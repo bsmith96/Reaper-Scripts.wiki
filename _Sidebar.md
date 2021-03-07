@@ -1,0 +1,4 @@
+- [Recording](https://github.com/bsmith96/Reaper-Scripts/wiki/Recording)
+- [Markers](https://github.com/bsmith96/Reaper-Scripts/wiki/Markers)
+- [Structure](https://github.com/bsmith96/Reaper-Scripts/wiki/Structure)
+- [Miscellaneous](https://github.com/bsmith96/Reaper-Scripts/wiki/Miscellaneous)
