@@ -1,4 +1,4 @@
-## [Recording](/Recording)
+## Recording
 
 - Arm Tracks For Recording
 
